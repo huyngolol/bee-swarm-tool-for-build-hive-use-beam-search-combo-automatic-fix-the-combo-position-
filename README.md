@@ -1,5 +1,6 @@
 # bee-swarm-tool-for-build-hive-use-beam-search-combo-automatic-fix-the-combo-position-
 # 🐝 Bee Swarm Tool
+# Download run file at release location
 
 Tired of building your hive by hand, or ending up with a layout that
 isn't well optimized? **Bee Swarm Tool** helps you plan it.
