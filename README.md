@@ -25,7 +25,8 @@ placements and calculates your hive's total stats.
 1. Download the ZIP file from **Releases**
 2. Extract the whole folder
 3. Run **BeeSwarmTool.exe**
-<img width="729" height="476" alt="image" src="https://github.com/user-attachments/assets/882886fe-3bf6-4fda-b3be-baf1343fce3f" />
+<img width="1918" height="982" alt="image" src="https://github.com/user-attachments/assets/8759bdff-fa22-4df9-8728-8a4a584c1f3c" />
+
 
 ## How to use
 1. **Select combos** from the recommendations and read their notes
